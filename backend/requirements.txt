@@ -1,0 +1,7 @@
+anthropic>=2.20
+fastapi>=0.168
+uvicorn[standard]>=0.56
+python-multipart
+pymupdf>=2.2
+tavily-python>=0.8.5
+pydantic>=2.14

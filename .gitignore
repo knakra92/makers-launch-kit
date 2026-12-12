@@ -1,0 +1,12 @@
+backend/.env
+backend/.venv/
+backend/runs/
+frontend/node_modules/
+frontend/dist/
+.tavily/
+.DS_Store
+demo-video/out/
+.env
+*.env
+__pycache__/
+*.pyc

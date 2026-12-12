@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "mode": "pro",
+  "look": "keynote",
+  "format": "16:9",
+  "voice": {
+    "name": "af_heart"
+  },
+  "music": {
+    "bed": "drift",
+    "bpm": 90
+  },
+  "seed": 7,
+  "generatedBy": {
+    "model": "claude-opus-5-5",
+    "agent": "Claude Code"
+  },
+  "shots": [
+    {
+      "id": "product",
+      "show": "media",
+      "src": "assets/product.png",
+      "fit": "cutout",
+      "caption": "Belle Isle 3-Tier Bookshelf",
+      "credit": "Sample maker: Rouge River Woodworks",
+      "say": "Rouge River Woodworks makes this bookshelf in Detroit."
+    },
+    {
+      "id": "manual",
+      "show": "clipping",
+      "src": "assets/manual-page.png",
+      "caption": "The only thing they have",
+      "regions": {
+        "steps": [
+          0.05,
+          0.08,
+          0.9,
+          0.42
+        ]
+      },
+      "say": "All they have is a *five page manual*. No price, no listing, and no idea which rules apply.",
+      "on": [
+        {
+          "at": "word:manual",
+          "do": "circle",
+          "target": "region:steps"
+        }
+      ]
+    },
+    {
+      "id": "upload",
+      "show": "screen",
+      "src": "assets/home.png",
+      "frame": "browser",
+      "title": "Maker Launch Kit",
+      "url": "localhost:5173",
+      "regions": {
+        "drop": [
+          0.03,
+          0.47,
+          0.44,
+          0.15
+        ]
+      },
+      "zoom": "drop",
+      "say": "So they drop the manual into Maker Launch Kit.",
+      "cut": "zoom"
+    },
+    {
+      "id": "agents",
+      "show": "screen",
+      "src": "assets/agents.png",
+      "frame": "browser",
+      "title": "Belle Isle 3-Tier Bookshelf",
+      "url": "localhost:5173/?run=6b90a0f0ee",
+      "regions": {
+        "orbit": [
+          0.17,
+          0.04,
+          0.56,
+          0.9
+        ]
+      },
+      "zoom": "orbit",
+      "say": "Eight Claude agents fan out, searching the live web with *Tavily*.",
+      "cut": "blur"
+    },
+    {
+      "id": "trace",
+      "show": "clipping",
+      "src": "assets/agents.png",
+      "regions": {
+        "inspector": [
+          0.74,
+          0.02,
+          0.26,
+          0.8
+        ]
+      },
+      "cut": "crossfade",
+      "say": "Click any agent to see every search it ran, and every page it read.",
+      "caption": "Compliance Checker, opened",
+      "on": [
+        {
+          "at": "word:search",
+          "do": "circle",
+          "target": "region:inspector"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "show": "number",
+      "value": 349,
+      "prefix": "$",
+      "label": "suggested price, from live listings",
+      "kicker": "Market Scout",
+      "say": "The market scout prices it at *three hundred forty nine* dollars.",
+      "cut": "fade"
+    },
+    {
+      "id": "rules",
+      "show": "screen",
+      "src": "assets/rules.png",
+      "frame": "browser",
+      "title": "Rules",
+      "url": "localhost:5173/?run=6b90a0f0ee",
+      "regions": {
+        "tsca": [
+          0.04,
+          0.56,
+          0.92,
+          0.3
+        ]
+      },
+      "zoom": "tsca",
+      "say": "The rules come only from government sites, like *formaldehyde labeling* for plywood.",
+      "cut": "wipe"
+    },
+    {
+      "id": "claims",
+      "show": "screen",
+      "src": "assets/claims.png",
+      "frame": "browser",
+      "title": "Claim check",
+      "url": "localhost:5173/?run=6b90a0f0ee",
+      "regions": {
+        "removed": [
+          0.04,
+          0.1,
+          0.92,
+          0.38
+        ]
+      },
+      "zoom": "removed",
+      "say": "Then a verifier checks every claim. Anything the evidence cannot back is *removed*.",
+      "cut": "crossfade"
+    },
+    {
+      "id": "assembly",
+      "show": "media",
+      "src": "assets/assembly.mp4",
+      "fit": "bleed",
+      "in": 26,
+      "out": 33,
+      "muted": true,
+      "caption": "Rendered in Blender from the manual",
+      "say": "And the manual becomes a narrated *3D assembly video*, built in Blender.",
+      "cut": "fade"
+    },
+    {
+      "id": "oversight",
+      "show": "screen",
+      "src": "assets/admin.png",
+      "frame": "browser",
+      "title": "Agent oversight",
+      "url": "localhost:5173/admin",
+      "regions": {
+        "scores": [
+          0.26,
+          0.53,
+          0.69,
+          0.37
+        ]
+      },
+      "zoom": "scores",
+      "say": "An overseer scores every agent, so you know which one to *fix next*.",
+      "cut": "blur"
+    },
+    {
+      "id": "close",
+      "show": "end",
+      "say": "One manual in. A verified launch kit out, in about *four minutes*.",
+      "ask": "Built with Claude and Tavily in Detroit",
+      "mark": "Maker Launch Kit",
+      "cut": "fade"
+    }
+  ]
+}
